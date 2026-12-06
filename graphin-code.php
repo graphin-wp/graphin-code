@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Graph'in Code
  * Description:       Bouts de code maison (PHP, HTML, CSS, JavaScript) gérés depuis l'administration, sans WPCode : exécution partout, en tête ou en pied de page, ou par shortcode. Contrôle de syntaxe avant activation, arrêt automatique d'un code qui plante, mode secours.
- * Version:           0.2.0
+ * Version:           0.2.1
  * Author:            Graph'in
  * Author URI:        https://www.graph-in.fr
  * Requires at least: 5.7
@@ -16,7 +16,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('GCODE_VERSION', '0.2.0');
+define('GCODE_VERSION', '0.2.1');
 define('GCODE_PATH', plugin_dir_path(__FILE__));
 define('GCODE_URL', plugin_dir_url(__FILE__));
 

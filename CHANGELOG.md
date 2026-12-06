@@ -1,5 +1,9 @@
 # Journal des versions
 
+## 0.2.1 (06/12/2026)
+
+- Version de contrôle du circuit de mise à jour automatique, sans changement de fonctionnement.
+
 ## 0.2.0 (05/12/2026)
 
 - Mises à jour depuis les releases GitHub, installées automatiquement 24 h après leur publication.
